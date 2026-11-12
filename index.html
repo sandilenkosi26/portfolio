@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandile Nkosi — Software Developer</title>
+<meta name="description" content="Portfolio of Sandile Nkosi, aspiring Software Developer from South Africa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+
+<!-- ===== NAV : styled as editor tab bar ===== -->
+<header class="tabbar" id="tabbar">
+  <div class="tabbar-inner">
+    <div class="brand">
+      <span class="brand-bracket">&lt;</span>SN<span class="brand-bracket">/&gt;</span>
+    </div>
+    <nav class="tabs" id="nav-tabs">
+      <a href="#home" class="tab active" data-tab="home.tsx">home</a>
+      <a href="#about" class="tab" data-tab="about.md">about</a>
+      <a href="#skills" class="tab" data-tab="skills.json">skills</a>
+      <a href="#projects" class="tab" data-tab="projects/">projects</a>
+      <a href="#experience" class="tab" data-tab="experience.log">experience</a>
+      <a href="#education" class="tab" data-tab="education.yml">education</a>
+      <!-- <a href="#certificates" class="tab" data-tab="certs/">certificates</a> -->
+      <a href="#resume" class="tab" data-tab="resume.pdf">resume</a>
+      <a href="#contact" class="tab" data-tab="contact.sh">contact</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HOME ===== -->
+<section id="home" class="section hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Software Developer</p>
+      <h1 class="hero-title">
+        Sandile Nkosi
+      </h1>
+      <div class="terminal-line mono">
+        <span class="prompt">sandile@dev</span><span class="colon">:</span><span class="path">~</span><span class="dollar">$</span>
+        <span class="typed" id="typed-text"></span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-sub">Aspiring Software Developer building modern, secure, user-focused web applications — based in South Africa.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="assets/Sandile_Nkosi_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">View CV ↗</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-status mono">
+        <span class="dot"></span> open to work — Software / Web / Full-Stack / Junior Developer roles
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="photo-frame">
+        <div class="photo-frame-tab mono">portrait.jpg</div>
+        <img src="assets/sandile.jpeg" alt="Sandile Nkosi standing in front of the MUT campus sign" class="hero-photo">
+      </div>
+      <div class="float-chip chip-1 mono">HTML · CSS · JS</div>
+      <div class="float-chip chip-2 mono">React · PHP</div>
+      <div class="float-chip chip-3 mono">MySQL · C# · Java</div>
+    </div>
+  </div>
+  <div class="scroll-cue mono" aria-hidden="true">scroll<span class="arrow">↓</span></div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section" data-file="about.md">
+  <div class="section-head">
+    <p class="eyebrow-label">01 — About</p>
+    <h2 class="section-title">About Me</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-copy">
+      <p>Hi, I'm <strong>Sandile Nkosi</strong>, an aspiring Software Developer from South Africa with a Diploma in Information Technology. I am passionate about designing and developing modern, user-friendly, and secure software solutions that solve real-world problems.</p>
+      <p>I have experience building web applications using HTML, CSS, JavaScript, React, PHP, MySQL, C#, and Java. During my Work Integrated Learning (WIL), I gained practical industry experience by developing and maintaining websites, implementing new features, fixing bugs, and working with modern development tools and technologies.</p>
+      <p>I enjoy both front-end and back-end development and continuously expand my skills by working on personal projects, learning new technologies, and exploring best practices in software development. I believe in writing clean, maintainable code and creating applications that provide an excellent user experience.</p>
+      <p>I am currently seeking opportunities as a <strong>Software Developer, Web Developer, Full-Stack Developer, or Junior Developer</strong>, where I can contribute to meaningful projects, continue learning from experienced professionals, and grow my career in the technology industry.</p>
+      <p>Outside of coding, I enjoy exploring emerging technologies, improving my development skills, and building projects that challenge me to become a better developer every day.</p>
+    </div>
+    <div class="about-meta">
+      <div class="meta-card">
+        <p class="meta-label mono">location</p>
+        <p class="meta-value">South Africa</p>
+      </div>
+      <div class="meta-card">
+        <p class="meta-label mono">focus</p>
+        <p class="meta-value">Front-End &amp; Back-End Development</p>
+      </div>
+      <div class="meta-card">
+        <p class="meta-label mono">status</p>
+        <p class="meta-value">Seeking Junior / Full-Stack roles</p>
+      </div>
+      <div class="meta-card">
+        <p class="meta-label mono">qualification</p>
+        <p class="meta-value">Diploma in Information Technology</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="section" data-file="skills.json">
+  <div class="section-head">
+    <p class="eyebrow-label">02 — Skills</p>
+    <h2 class="section-title">Skills</h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <p class="skill-key mono">"languages"</p>
+      <ul class="skill-list">
+        <li>JavaScript</li><li>PHP</li><li>C#</li><li>Java</li><li>HTML5</li><li>CSS3</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <p class="skill-key mono">"frameworks"</p>
+      <ul class="skill-list">
+        <li>React</li><li>Node.js</li><li>.NET</li><li>Bootstrap</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <p class="skill-key mono">"databases"</p>
+      <ul class="skill-list">
+        <li>MySQL</li><li>Firebase</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <p class="skill-key mono">"tools"</p>
+      <ul class="skill-list">
+        <li>VS Code</li><li>Git &amp; GitHub</li><li>Web Hosting / cPanel</li><li>AI Tools</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="section" data-file="projects/">
+  <div class="section-head">
+    <p class="eyebrow-label">03 — Projects</p>
+    <h2 class="section-title">Projects</h2>
+  </div>
+  <div class="projects-grid">
+    <article class="project-card">
+      <div class="project-thumb">
+        <iframe src="https://siphosethuco-op.org.za" title="Siphosethu Co-op preview" loading="lazy"></iframe>
+      </div>
+      <div class="project-body">
+        <p class="project-tag mono">business website</p>
+        <h3>Siphosethu Co-op</h3>
+        <p>A full business website built and deployed for a client, including hosting setup, content structure, and a responsive, accessible layout.</p>
+        <div class="project-stack mono">HTML · CSS · JavaScript · Hosting</div>
+        <div class="project-links">
+          <a href="https://siphosethuco-op.org.za" target="_blank" rel="noopener noreferrer" class="project-link">Live Site ↗</a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link muted">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-thumb">
+        <iframe src="https://6a0cbf6dbb7278ca419e1f4d--snazzy-lamington-a7f20c.netlify.app/" title="MUT Faculty of ICT Website preview" loading="lazy"></iframe>
+      </div>
+      <div class="project-body">
+        <p class="project-tag mono">university project</p>
+        <h3>MUT Faculty of ICT Website Refurbish</h3>
+        <p>Rebuilt the department's multi-page website with an animated hero, dropdown navigation, tabbed programme cards, a chatbot, and search — all in MUT brand colours.</p>
+        <div class="project-stack mono">HTML · CSS · JavaScript</div>
+        <div class="project-links">
+          <a href="https://6a0cbf6dbb7278ca419e1f4d--snazzy-lamington-a7f20c.netlify.app/" class="project-link">Live Site ↗</a>
+          <a href="https://github.com/sandilenkosi26/MUT-ICT-DEPARTMENT" target="_blank" rel="noopener noreferrer" class="project-link muted">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-thumb">
+        <iframe src="https://cliniceaseapp.netlify.app/" title="ClinicEase preview" loading="lazy"></iframe>
+      </div>
+      <div class="project-body">
+        <p class="project-tag mono">web application</p>
+        <h3>ClinicEase</h3>
+        <p>A clinic management system built to streamline patient records, appointments, and administrative workflows.</p>
+        <div class="project-stack mono">HTML · CSS · JavaScript</div>
+        <div class="project-links">
+          <a href="https://cliniceaseapp.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live Site ↗</a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link muted">GitHub</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience" class="section" data-file="experience.log">
+  <div class="section-head">
+    <p class="eyebrow-label">04 — Experience</p>
+    <h2 class="section-title">Experience</h2>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <p class="timeline-date mono">1 September 2026 – Present</p>
+        <h3>Software Developer Intern — Durban University of Technology App Factory</h3>
+        <ul>
+          <li>Working on the DUT Forms system, a web-based platform built with C# and MySQL.</li>
+          <li>Acting as Head of Support — leading the support function for the system.</li>
+          <li>Fully integrated the support ticket feature into the DUT Forms system end-to-end.</li>
+          <li>Engineered and designed the support database schema in MySQL to handle ticketing workflows.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <p class="timeline-date mono">10 March 2026 – 30 August 2026</p>
+        <h3>Software Developer Intern — AllInIT</h3>
+        <ul>
+          <li>Designed and developed websites for multiple businesses, delivering tailored web solutions to client requirements.</li>
+          <li>Managed web hosting setup and deployment, ensuring websites were live, accessible, and performant.</li>
+          <li>Integrated Firebase as a cloud-based database solution for real-time data storage and retrieval.</li>
+          <li>Collaborated with clients and team members to gather requirements and deliver projects on time.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <p class="timeline-date mono">February 2025 – Present</p>
+        <h3>Student Mentor — Mangosuthu University of Technology</h3>
+        <ul>
+          <li>Mentors fellow students in programming and IT coursework.</li>
+          <li>Assists peers with practical projects and academic challenges.</li>
+          <li>Developed leadership and communication skills through peer support.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education" class="section" data-file="education.yml">
+  <div class="section-head">
+    <p class="eyebrow-label">05 — Education</p>
+    <h2 class="section-title">Education</h2>
+  </div>
+  <div class="edu-card">
+    <div class="edu-icon mono">MUT</div>
+    <div class="edu-body">
+      <h3>Diploma in Information Technology: Software Development</h3>
+      <p class="edu-sub">Mangosuthu University of Technology · Expected 2026</p>
+      <p>Coursework and practical training spanning software development, databases, and systems design, complemented by hands-on Work Integrated Learning experience in industry.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATES ===== -->
+<!-- Commented out until certificates are earned
+<section id="certificates" class="section" data-file="certs/">
+  <div class="section-head">
+    <p class="eyebrow-label">06 — Certificates</p>
+    <h2 class="section-title">Certificates</h2>
+  </div>
+  <div class="certs-grid" id="certs-grid">
+    <div class="cert-card">
+      <p class="cert-badge mono">CERT</p>
+      <h3>Work Integrated Learning Completion</h3>
+      <p class="cert-issuer">AllInIT</p>
+    </div>
+    <div class="cert-card cert-card--add">
+      <p class="mono">+ add certificate</p>
+    </div>
+  </div>
+  <p class="certs-note mono">// swap in your certification images/PDFs here as you earn them</p>
+</section>
+-->
+
+<!-- ===== RESUME / CV ===== -->
+<section id="resume" class="section" data-file="resume.pdf">
+  <div class="section-head">
+    <p class="eyebrow-label">07 — Resume</p>
+    <h2 class="section-title">View My CV</h2>
+  </div>
+  <div class="resume-card">
+    <div class="resume-info">
+      <p class="resume-name mono">Sandile_Nkosi_CV.pdf</p>
+      <p>My full CV covers my professional experience, projects, education and technical skills in more detail than this page. Open it inline below, or download it to keep a copy.</p>
+      <div class="resume-actions">
+        <a href="assets/Sandile_Nkosi_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open CV ↗</a>
+        <a href="assets/Sandile_Nkosi_CV.pdf" download class="btn btn-ghost">Download CV ↓</a>
+      </div>
+    </div>
+    <div class="resume-preview">
+      <div class="resume-preview-tab mono">Sandile_Nkosi_CV.pdf</div>
+      <iframe src="assets/Sandile_Nkosi_CV.pdf" title="Sandile Nkosi CV preview" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section" data-file="contact.sh">
+  <div class="section-head">
+    <p class="eyebrow-label">08 — Contact</p>
+    <h2 class="section-title">Contact</h2>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <p>Have a role, project, or opportunity in mind? I'd love to hear from you.</p>
+      <a href="mailto:sandilenkosi267@gmail.com" class="contact-row">
+        <span class="contact-label mono">email</span>
+        <span class="contact-value">sandilenkosi267@gmail.com</span>
+      </a>
+      <a href="tel:+27781767579" class="contact-row">
+        <span class="contact-label mono">phone</span>
+        <span class="contact-value">078 176 7579</span>
+      </a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-row">
+        <span class="contact-label mono">linkedin</span>
+        <span class="contact-value">www.linkedin.com/in/sandile-nkosi-b57a6b33b</span>
+      </a>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-row">
+        <span class="contact-label mono">github</span>
+        <span class="contact-value">https://github.com/sandilenkosi26</span>
+      </a>
+      <a href="assets/Sandile_Nkosi_CV.pdf" target="_blank" rel="noopener noreferrer" class="contact-row">
+        <span class="contact-label mono">cv</span>
+        <span class="contact-value">View / Download CV ↗</span>
+      </a>
+    </div>
+    <form class="contact-form" id="contact-form">
+      <label class="field">
+        <span class="mono">name</span>
+        <input type="text" name="name" id="name" required placeholder="Your name">
+      </label>
+      <label class="field">
+        <span class="mono">email</span>
+        <input type="email" name="email" id="email" required placeholder="you@example.com">
+      </label>
+      <label class="field">
+        <span class="mono">message</span>
+        <textarea name="message" id="message" rows="5" required placeholder="Tell me about the opportunity..."></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+        <span class="btn-text">Send Message</span>
+      </button>
+      <p class="form-status mono" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer mono">
+  <p>&copy; <span id="year"></span> Sandile Nkosi — built with HTML, CSS &amp; JavaScript.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
