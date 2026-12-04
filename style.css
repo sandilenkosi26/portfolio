@@ -238,6 +238,7 @@ img{max-width:100%; display:block;}
 .project-thumb iframe{
   width:250%; height:250%; transform:scale(.4); transform-origin:top left; border:none; pointer-events:none;
 }
+.project-thumb img{width:100%; height:100%; object-fit:cover; object-position:top; display:block;}
 .placeholder-thumb{display:flex; align-items:center; justify-content:center; color:var(--text-dim); font-size:13px;
   background:
     linear-gradient(135deg, rgba(31,47,82,.05), transparent 60%),
